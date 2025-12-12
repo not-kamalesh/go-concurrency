@@ -1,0 +1,82 @@
+I am in Producer-Consumer
+Calling ProduceAndConsume
+[1765524967289041000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_4, TaskID:Producer_4-0
+[1765524967289085000] [len=0] Producer: Status:Produced , ProducerID:Producer_4, TaskID:Producer_4-0
+[1765524967289094000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_4, TaskID:Producer_4-1
+[1765524967289101000] [len=0] Producer: Status:Produced , ProducerID:Producer_4, TaskID:Producer_4-1
+[1765524967289108000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_4, TaskID:Producer_4-2
+[1765524967289114000] [len=0] Producer: Status:Produced , ProducerID:Producer_4, TaskID:Producer_4-2
+[1765524967289120000] Producer: Status:Shutting Down, ProducerID:Producer_4
+[1765524967289108000] [len=0] Consumer: Status:PickedUp   , ConsumerID:Consumer_0, TaskID:Producer_4-1
+[1765524967289142000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_3, TaskID:Producer_3-0
+[1765524967289166000] [len=1] Producer: Status:Produced , ProducerID:Producer_3, TaskID:Producer_3-0
+[1765524967289176000] [len=1 -> pending] Producer: Status:Preparing , ProducerID:Producer_3, TaskID:Producer_3-1
+[1765524967289182000] [len=2] Producer: Status:Produced , ProducerID:Producer_3, TaskID:Producer_3-1
+[1765524967289042000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_0, TaskID:Producer_0-0
+[1765524967289125000] [len=0] Consumer: Status:PickedUp   , ConsumerID:Consumer_1, TaskID:Producer_4-2
+[1765524967289230000] [len=3] Consumer: Status:Completed , ConsumerID:Consumer_1, TaskID:Producer_4-2
+[1765524967289147000] [len=0] Consumer: Status:Completed , ConsumerID:Consumer_0, TaskID:Producer_4-1
+[1765524967289253000] [len=1] Consumer: Status:PickedUp   , ConsumerID:Consumer_0, TaskID:Producer_3-1
+[1765524967289262000] [len=1] Consumer: Status:Completed , ConsumerID:Consumer_0, TaskID:Producer_3-1
+[1765524967289268000] [len=0] Consumer: Status:PickedUp   , ConsumerID:Consumer_0, TaskID:Producer_0-0
+[1765524967289274000] [len=0] Consumer: Status:Completed , ConsumerID:Consumer_0, TaskID:Producer_0-0
+[1765524967289098000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_1, TaskID:Producer_1-0
+[1765524967289293000] [len=0] Producer: Status:Produced , ProducerID:Producer_1, TaskID:Producer_1-0
+[1765524967289301000] [len=0] Consumer: Status:PickedUp   , ConsumerID:Consumer_0, TaskID:Producer_1-0
+[1765524967289317000] [len=0] Consumer: Status:Completed , ConsumerID:Consumer_0, TaskID:Producer_1-0
+[1765524967289088000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_2, TaskID:Producer_2-0
+[1765524967289344000] [len=0] Producer: Status:Produced , ProducerID:Producer_2, TaskID:Producer_2-0
+[1765524967289089000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_5, TaskID:Producer_5-0
+[1765524967289365000] [len=1] Producer: Status:Produced , ProducerID:Producer_5, TaskID:Producer_5-0
+[1765524967289374000] [len=1 -> pending] Producer: Status:Preparing , ProducerID:Producer_5, TaskID:Producer_5-1
+[1765524967289304000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_1, TaskID:Producer_1-1
+[1765524967289402000] [len=3] Producer: Status:Produced , ProducerID:Producer_1, TaskID:Producer_1-1
+[1765524967289411000] [len=3 -> pending] Producer: Status:Preparing , ProducerID:Producer_1, TaskID:Producer_1-2
+[1765524967289417000] [len=4] Producer: Status:Produced , ProducerID:Producer_1, TaskID:Producer_1-2
+[1765524967289423000] Producer: Status:Shutting Down, ProducerID:Producer_1
+[1765524967289356000] [len=0] Consumer: Status:PickedUp   , ConsumerID:Consumer_0, TaskID:Producer_2-0
+[1765524967289443000] [len=4] Consumer: Status:Completed , ConsumerID:Consumer_0, TaskID:Producer_2-0
+[1765524967289451000] [len=3] Consumer: Status:PickedUp   , ConsumerID:Consumer_0, TaskID:Producer_5-0
+[1765524967289458000] [len=3] Consumer: Status:Completed , ConsumerID:Consumer_0, TaskID:Producer_5-0
+[1765524967289189000] [len=2 -> pending] Producer: Status:Preparing , ProducerID:Producer_3, TaskID:Producer_3-2
+[1765524967289496000] [len=3] Producer: Status:Produced , ProducerID:Producer_3, TaskID:Producer_3-2
+[1765524967289504000] Producer: Status:Shutting Down, ProducerID:Producer_3
+[1765524967289379000] [len=2] Producer: Status:Produced , ProducerID:Producer_5, TaskID:Producer_5-1
+[1765524967289526000] [len=3 -> pending] Producer: Status:Preparing , ProducerID:Producer_5, TaskID:Producer_5-2
+[1765524967289102000] [len=0] Consumer: Status:PickedUp   , ConsumerID:Consumer_2, TaskID:Producer_4-0
+[1765524967289546000] [len=4] Consumer: Status:Completed , ConsumerID:Consumer_2, TaskID:Producer_4-0
+[1765524967289556000] [len=3] Consumer: Status:PickedUp   , ConsumerID:Consumer_2, TaskID:Producer_1-1
+[1765524967289562000] [len=3] Consumer: Status:Completed , ConsumerID:Consumer_2, TaskID:Producer_1-1
+[1765524967289239000] [len=2] Consumer: Status:PickedUp   , ConsumerID:Consumer_1, TaskID:Producer_3-0
+[1765524967289584000] [len=2] Consumer: Status:Completed , ConsumerID:Consumer_1, TaskID:Producer_3-0
+[1765524967289590000] [len=1] Consumer: Status:PickedUp   , ConsumerID:Consumer_1, TaskID:Producer_3-2
+[1765524967289464000] [len=2] Consumer: Status:PickedUp   , ConsumerID:Consumer_0, TaskID:Producer_5-1
+[1765524967289609000] [len=1] Consumer: Status:Completed , ConsumerID:Consumer_0, TaskID:Producer_5-1
+[1765524967289616000] [len=0] Consumer: Status:PickedUp   , ConsumerID:Consumer_0, TaskID:Producer_5-2
+[1765524967289622000] [len=0] Consumer: Status:Completed , ConsumerID:Consumer_0, TaskID:Producer_5-2
+[1765524967289533000] [len=4] Producer: Status:Produced , ProducerID:Producer_5, TaskID:Producer_5-2
+[1765524967289641000] Producer: Status:Shutting Down, ProducerID:Producer_5
+[1765524967289354000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_2, TaskID:Producer_2-1
+[1765524967289658000] [len=0] Producer: Status:Produced , ProducerID:Producer_2, TaskID:Producer_2-1
+[1765524967289668000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_2, TaskID:Producer_2-2
+[1765524967289609000] [len=1] Consumer: Status:Completed , ConsumerID:Consumer_1, TaskID:Producer_3-2
+[1765524967289683000] [len=0] Consumer: Status:PickedUp   , ConsumerID:Consumer_1, TaskID:Producer_2-2
+[1765524967289690000] [len=0] Consumer: Status:Completed , ConsumerID:Consumer_1, TaskID:Producer_2-2
+[1765524967289674000] [len=1] Producer: Status:Produced , ProducerID:Producer_2, TaskID:Producer_2-2
+[1765524967289704000] Producer: Status:Shutting Down, ProducerID:Producer_2
+[1765524967289208000] [len=3] Producer: Status:Produced , ProducerID:Producer_0, TaskID:Producer_0-0
+[1765524967289717000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_0, TaskID:Producer_0-1
+[1765524967289723000] [len=0] Producer: Status:Produced , ProducerID:Producer_0, TaskID:Producer_0-1
+[1765524967289730000] [len=0 -> pending] Producer: Status:Preparing , ProducerID:Producer_0, TaskID:Producer_0-2
+[1765524967289738000] [len=1] Producer: Status:Produced , ProducerID:Producer_0, TaskID:Producer_0-2
+[1765524967289744000] Producer: Status:Shutting Down, ProducerID:Producer_0
+[1765524967289671000] [len=0] Consumer: Status:PickedUp   , ConsumerID:Consumer_0, TaskID:Producer_2-1
+[1765524967289755000] [len=1] Consumer: Status:Completed , ConsumerID:Consumer_0, TaskID:Producer_2-1
+[1765524967289762000] [len=0] Consumer: Status:PickedUp   , ConsumerID:Consumer_0, TaskID:Producer_0-2
+[1765524967289779000] [len=0] Consumer: Status:Completed , ConsumerID:Consumer_0, TaskID:Producer_0-2
+[1765524967289730000] [len=0] Consumer: Status:PickedUp   , ConsumerID:Consumer_1, TaskID:Producer_0-1
+[1765524967289800000] [len=0] Consumer: Status:Completed , ConsumerID:Consumer_1, TaskID:Producer_0-1
+[1765524967289568000] [len=2] Consumer: Status:PickedUp   , ConsumerID:Consumer_2, TaskID:Producer_1-2
+[1765524967289815000] [len=0] Consumer: Status:Completed , ConsumerID:Consumer_2, TaskID:Producer_1-2
+All tasks processed. Queue size: 0
+Completed ProduceAndConsume
